@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Retirement Flow</title>
+    
+    <link rel="manifest" href="manifest.json">
+    
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Retirement Flow">
+    <link rel="apple-touch-icon" href="icon-192.png">
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Retirement Cash Flow Planner</h1>
+            <p>Calculate your required portfolio withdrawal</p>
+        </header>
+
+        <div class="grid">
+            <section class="card">
+                <h2>Expected Income</h2>
+                <div class="input-group">
+                    <label>Salary</label>
+                    <input type="number" id="inc-salary" class="calc-input" value="0" min="0">
+                </div>
+                <div class="input-group">
+                    <label>Pension</label>
+                    <input type="number" id="inc-pension" class="calc-input" value="0" min="0">
+                </div>
+                <div class="input-group">
+                    <label>Social Security</label>
+                    <input type="number" id="inc-ss" class="calc-input" value="0" min="0">
+                </div>
+                <div class="input-group">
+                    <label>Business / Real Estate</label>
+                    <input type="number" id="inc-biz" class="calc-input" value="0" min="0">
+                </div>
+                <div class="input-group">
+                    <label>Other Income</label>
+                    <input type="number" id="inc-other" class="calc-input" value="0" min="0">
+                </div>
+                <div class="total-row">
+                    <span>Total Income:</span>
+                    <span id="total-income">$0</span>
+                </div>
+            </section>
+
+            <section class="card">
+                <h2>Estimated Expenses</h2>
+                <h3>Non-Discretionary</h3>
+                <div class="input-group">
+                    <label>Basic Living</label>
+                    <input type="number" id="exp-living" class="calc-input" value="0" min="0">
+                </div>
+                <div class="input-group">
+                    <label>Mortgage</label>
+                    <input type="number" id="exp-mortgage" class="calc-input" value="0" min="0">
+                </div>
+                <div class="input-group">
+                    <label>Debt / Credit Cards</label>
+                    <input type="number" id="exp-debt" class="calc-input" value="0" min="0">
+                </div>
+                <div class="input-group">
+                    <label>Taxes</label>
+                    <input type="number" id="exp-taxes" class="calc-input" value="0" min="0">
+                </div>
+                <div class="input-group">
+                    <label>Healthcare & Insurance</label>
+                    <input type="number" id="exp-health" class="calc-input" value="0" min="0">
+                </div>
+
+                <h3 class="mt-4">Discretionary</h3>
+                <div class="input-group">
+                    <label>Travel</label>
+                    <input type="number" id="exp-travel" class="calc-input" value="0" min="0">
+                </div>
+                <div class="input-group">
+                    <label>Hobbies</label>
+                    <input type="number" id="exp-hobbies" class="calc-input" value="0" min="0">
+                </div>
+                <div class="input-group">
+                    <label>Luxuries & Gifts</label>
+                    <input type="number" id="exp-lux" class="calc-input" value="0" min="0">
+                </div>
+                
+                <div class="total-row">
+                    <span>Total Expenses:</span>
+                    <span id="total-expenses">$0</span>
+                </div>
+            </section>
+        </div>
+
+        <section class="result-card">
+            <h2>Portfolio Withdrawal Need</h2>
+            <p>The annual cash flow required from your investments.</p>
+            <div id="net-result" class="result-value">$0</div>
+        </section>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
